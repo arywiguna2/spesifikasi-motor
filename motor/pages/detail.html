@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Detail Motor</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+
+<header class="navbar">
+  <h1>Modif<span>Zone</span></h1>
+</header>
+
+<section class="container detail">
+  <h2 id="namaMotor"></h2>
+
+  <img id="fotoMotor" class="detail-img" src="" alt="motor">
+
+  <h3>Spesifikasi Modifikasi</h3>
+  <ul>
+    <li>Velg : Ring17</li>
+    <li>Knalpot : ARM Lauster V2</li>
+    <li>Shock : DBS</li>
+  </ul>
+
+  <br>
+  <a href="../index.html">← Kembali</a>
+</section>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const motor = params.get("motor");
+
+  document.getElementById("namaMotor").innerText = motor;
+
+  const fotoMotor = document.getElementById("fotoMotor");
+
+  if (motor === "Honda vario 125") {
+    fotoMotor.src = "../img/vario125.jpg";
+  } else if (motor === "Honda Vario") {
+    fotoMotor.src = "../img/vario160.jpg";
+  } else if (motor === "Yamaha Aerosx 155") {
+    fotoMotor.src = "../img/aerox155.jpg";
+  } else {
+    fotoMotor.src = "../img/default.jpg";
+  }
+</script>
+</body>
+</html>

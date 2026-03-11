@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Galeri Motor | ModifZone</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>Modif<span>Zone</span></h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="galeri.html" class="active">Galeri</a>
+    <a href="spesifikasi.html">Spesifikasi</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+</header>
+
+<section class="container">
+  <h2>Pilih Motor</h2>
+  <p class="subtitle">Klik motor untuk melihat galeri modifikasi</p>
+
+  <div class="cards">
+
+    <div class="card" onclick="goGaleri('vario125')">
+      <img src="../img/vario125/v8.jpg" alt="Vario 125 V2">
+      <h4>Honda Vario 125 V1</h4>
+    </div>
+
+    <div class="card" onclick="goGaleri('vario160')">
+      <img src="../img/vario125/v3.jpg" alt="Vario 160 V2">
+      <h4>Honda Vario 125 V2</h4>
+    </div>
+
+    <div class="card" onclick="goGaleri('vario125')">
+      <img src="../img/vario125/v4.jpg" alt="Aerox 155 V2">
+      <h4>Honda Vario 125 V2</h4>
+    </div>
+
+    <div class="card" onclick="goGaleri('vario125')">
+      <img src="../img/vario125/v7.jpg" alt="Vario 125 V2">
+      <h4>Honda Vario 125 V2</h4>
+    </div>
+
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 ModifZone</p>
+</footer>
+
+<script>
+  function goGaleri(motor) {
+    window.location.href = "galeri-detail.html?motor=" + motor;
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Galeri Motor | ModifZone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../assets/css/galeri.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>Modif<span>Zone</span></h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="galeri.html" class="active">Galeri</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="spesifikasi.html">Spesifikasi</a>
+  </nav>
+</header>
+
+<section class="container">
+  <h2>Pilih Motor</h2>
+  <p class="subtitle">Cari motor di bawah ini</p>
+
+  <input
+    type="text"
+    id="searchMotor"
+    class="search-box"
+    placeholder="Cari motor... Vario, Nmax, Stylo, Mio"
+    onkeyup="searchMotor()"
+  >
+
+  <div class="cards">
+
+    <div class="card" data-motor="vario 125">
+      <img src="../img/vario125/v3.jpg" alt="Honda Vario 125">
+      <h4>Honda Vario 125</h4>
+    </div>
+
+    <div class="card" data-motor="vario 160">
+      <img src="../img/vario160.jpg" alt="Honda Vario 160">
+      <h4>Honda Vario 160</h4>
+    </div>
+
+    <div class="card" data-motor="stylo">
+      <img src="../img/v10.jpg" alt="Honda Stylo">
+      <h4>Honda Stylo</h4>
+    </div>
+
+    <div class="card" data-motor="nmax">
+      <img src="../img/nmax.jpg" alt="Yamaha Nmax">
+      <h4>Yamaha Nmax</h4>
+    </div>
+
+    <div class="card" data-motor="mio">
+      <img src="../img/miowq.jpg" alt="Yamaha Mio">
+      <h4>Yamaha Mio</h4>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 ModifZone</p>
+</footer>
+
+<script>
+function searchMotor() {
+  const input = document.getElementById("searchMotor").value.toLowerCase();
+  const cards = document.querySelectorAll(".card");
+
+  cards.forEach(card => {
+    const motor = card.getAttribute("data-motor");
+    card.style.display = motor.includes(input) ? "" : "none";
+  });
+}
+</script>
+
+</body>
+</html>
